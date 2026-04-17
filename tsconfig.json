@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",      // 编译到 ES2020 语法
+    "module": "commonjs",    // Node.js 使用 commonjs 模块系统
+    "esModuleInterop": true, // 兼容 import/require 混用
+    "strict": true,          // 开启严格类型检查
+    "skipLibCheck": true,    // 跳过第三方库的类型检查（加快速度）
+    "resolveJsonModule": true,// 允许 import JSON 文件
+    "rootDir": "."           // 指定根目录（解决 TS 路径报错）
+  }
+}
+// Hardhat 默认支持 JavaScript
+// 加了 tsconfig.json 才能识别 TypeScript
+// ts-node 会读取这个配置来编译 .ts 文件
